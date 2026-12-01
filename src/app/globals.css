@@ -1,26 +1,120 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core Surfaces */
+  --background: #faf8f5;
+  --surface: #ffffff;
+  --surface-muted: #f3efe9;
+  --surface-elevated: #ffffff;
+
+  /* Ink & Typography */
+  --foreground: #1c1917;
+  --foreground-muted: #6b645c;
+  --foreground-subtle: #968e85;
+
+  /* Borders */
+  --border: #e7e2da;
+  --border-strong: #d5cdc1;
+
+  /* Brand & Fashion Accents */
+  --primary: #1c1917;
+  --primary-foreground: #faf8f5;
+  --accent: #b4533c;
+  --accent-hover: #98422e;
+  --accent-soft: #fdf1ee;
+  --accent-foreground: #ffffff;
+
+  /* Cloth-Shop Stock Semantic Tokens */
+  --status-in-stock-bg: #ecfdf5;
+  --status-in-stock-fg: #15803d;
+  --status-in-stock-border: #bbf7d0;
+
+  --status-low-stock-bg: #fffbeb;
+  --status-low-stock-fg: #b45309;
+  --status-low-stock-border: #fde68a;
+
+  --status-out-stock-bg: #fff1f2;
+  --status-out-stock-fg: #be123c;
+  --status-out-stock-border: #fecdd3;
+
+  /* Sidebar */
+  --sidebar-bg: #171412;
+  --sidebar-fg: #e7e2da;
+  --sidebar-muted: #9a9187;
+  --sidebar-hover: #26211e;
+  --sidebar-active: #2e2723;
+  --sidebar-border: #2a2420;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-in-stock-bg: var(--status-in-stock-bg);
+  --color-in-stock-fg: var(--status-in-stock-fg);
+  --color-in-stock-border: var(--status-in-stock-border);
+
+  --color-low-stock-bg: var(--status-low-stock-bg);
+  --color-low-stock-fg: var(--status-low-stock-fg);
+  --color-low-stock-border: var(--status-low-stock-border);
+
+  --color-out-stock-bg: var(--status-out-stock-bg);
+  --color-out-stock-fg: var(--status-out-stock-fg);
+  --color-out-stock-border: var(--status-out-stock-border);
+
+  --color-sidebar: var(--sidebar-bg);
+  --color-sidebar-fg: var(--sidebar-fg);
+  --color-sidebar-muted: var(--sidebar-muted);
+  --color-sidebar-hover: var(--sidebar-hover);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-sidebar-border: var(--sidebar-border);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: var(--border);
 }
 
+html,
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d5cdc1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b9afa1;
 }
