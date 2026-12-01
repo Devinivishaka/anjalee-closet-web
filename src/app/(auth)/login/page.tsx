@@ -88,27 +88,27 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen grid lg:grid-cols-12 bg-background">
       {/* Left Editorial Brand Showcase */}
-      <section className="relative hidden lg:flex lg:col-span-6 xl:col-span-7 flex-col justify-between overflow-hidden bg-sidebar p-10 xl:p-14 text-sidebar-fg">
-        {/* Subtle Warm Atmospheric Accents */}
-        <div className="pointer-events-none absolute -top-28 -right-24 h-96 w-96 rounded-full bg-accent/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-amber-700/15 blur-3xl" />
+      <section className="relative hidden lg:flex lg:col-span-6 xl:col-span-7 flex-col justify-between overflow-hidden bg-[#1e1530] p-10 xl:p-14 text-purple-100">
+        {/* Subtle Atmospheric Accents */}
+        <div className="pointer-events-none absolute -top-28 -right-24 h-96 w-96 rounded-full bg-purple-500/20 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-accent/15 blur-3xl" />
 
         {/* Brand Header */}
         <div className="relative z-10 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent text-white shadow-sm">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-purple-600 text-white shadow-sm">
               <Store className="h-5 w-5" />
             </div>
             <div>
               <p className="font-display text-2xl font-semibold tracking-tight text-white leading-none">
                 Anjalee
               </p>
-              <p className="text-xs tracking-[0.2em] uppercase text-sidebar-muted mt-1">
+              <p className="text-xs tracking-[0.2em] uppercase text-purple-300/80 mt-1">
                 Cloth Shop OS
               </p>
             </div>
           </div>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-sidebar-border bg-sidebar-hover/80 px-3 py-1 text-xs text-sidebar-muted">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-purple-400/20 bg-purple-950/60 px-3 py-1 text-xs text-purple-200">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
             Colombo Flagship · Online
           </span>
@@ -117,14 +117,14 @@ export default function LoginPage() {
         {/* Editorial Headline & Preview Card */}
         <div className="relative z-10 max-w-xl space-y-8">
           <div className="space-y-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-sidebar-border bg-sidebar-hover/70 px-3.5 py-1 text-xs font-medium text-amber-200/90">
-              <Sparkles className="h-3.5 w-3.5 text-accent" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-purple-400/20 bg-purple-950/60 px-3.5 py-1 text-xs font-medium text-purple-200">
+              <Sparkles className="h-3.5 w-3.5 text-purple-300" />
               Tailored for Apparel Retail &amp; Boutiques
             </div>
             <h1 className="font-display text-4xl xl:text-5xl font-semibold leading-[1.12] tracking-tight text-white">
               Every size, color, and counter bill in one calm workspace.
             </h1>
-            <p className="text-sm xl:text-base text-sidebar-muted leading-relaxed">
+            <p className="text-sm xl:text-base text-purple-200/75 leading-relaxed">
               Manage garment variant matrices, scan barcodes at the counter,
               handle instant size exchanges, and keep low-stock racks replenished
               before your bestsellers run dry.
@@ -132,17 +132,17 @@ export default function LoginPage() {
           </div>
 
           {/* Live Boutique Snapshot Card */}
-          <div className="rounded-2xl border border-sidebar-border bg-[#201c19]/90 p-5 backdrop-blur-sm space-y-4">
-            <div className="flex items-center justify-between border-b border-sidebar-border pb-3">
+          <div className="rounded-2xl border border-purple-400/20 bg-[#291e3e]/90 p-5 backdrop-blur-sm space-y-4">
+            <div className="flex items-center justify-between border-b border-purple-400/15 pb-3">
               <div>
-                <p className="text-xs uppercase tracking-wider text-sidebar-muted">
+                <p className="text-xs uppercase tracking-wider text-purple-300/80">
                   Featured Garment Matrix
                 </p>
                 <p className="text-sm font-medium text-white mt-0.5">
                   Colombo Linen Wrap Dress · Ivory
                 </p>
               </div>
-              <span className="font-mono text-xs text-sidebar-muted">
+              <span className="font-mono text-xs text-purple-300/80">
                 ANJ-LIN-014
               </span>
             </div>
@@ -156,9 +156,9 @@ export default function LoginPage() {
               ].map((variant) => (
                 <div
                   key={variant.size}
-                  className="rounded-xl border border-sidebar-border bg-sidebar/70 p-3 text-center"
+                  className="rounded-xl border border-purple-400/15 bg-[#1e1530]/80 p-3 text-center"
                 >
-                  <p className="text-xs font-medium text-sidebar-muted">
+                  <p className="text-xs font-medium text-purple-300/80">
                     Size {variant.size}
                   </p>
                   <p className="mt-1 font-mono text-lg font-semibold text-white">
@@ -187,9 +187,9 @@ export default function LoginPage() {
         </div>
 
         {/* Footer */}
-        <div className="relative z-10 flex items-center justify-between text-xs text-sidebar-muted">
-          <span>Phase 1 · Design System &amp; App Shell</span>
-          <span>v1.0 · Retail Workspace</span>
+        <div className="relative z-10 flex items-center justify-between text-xs text-purple-300/70">
+          <span>Anjalee Retail Workspace</span>
+          <span>v1.0 · Apparel POS &amp; Stock</span>
         </div>
       </section>
 
