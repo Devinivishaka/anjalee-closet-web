@@ -188,10 +188,10 @@ export function Sidebar() {
 
   return (
     <>
-      {/* Desktop Sidebar */}
+      {/* Desktop Sidebar (fixed/sticky to viewport height) */}
       <aside
         className={cn(
-          "relative hidden lg:flex flex-col shrink-0 border-r border-sidebar-border transition-[width] duration-200 ease-out",
+          "sticky top-0 z-40 hidden lg:flex h-screen flex-col shrink-0 border-r border-sidebar-border transition-[width] duration-200 ease-out",
           sidebarCollapsed ? "w-[74px]" : "w-[260px]"
         )}
       >
@@ -202,7 +202,7 @@ export function Sidebar() {
           type="button"
           onClick={toggleSidebar}
           aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-          className="absolute -right-3 top-20 z-20 flex h-6 w-6 items-center justify-center rounded-full border border-border bg-surface text-foreground-muted shadow-sm hover:text-foreground hover:border-border-strong transition-colors cursor-pointer"
+          className="absolute -right-3 top-20 z-50 flex h-6 w-6 items-center justify-center rounded-full border border-border bg-surface text-foreground-muted shadow-sm hover:text-foreground hover:border-border-strong transition-colors cursor-pointer"
         >
           {sidebarCollapsed ? (
             <ChevronRight className="h-3.5 w-3.5" />
@@ -224,7 +224,7 @@ export function Sidebar() {
             className="fixed inset-0 bg-black/50 backdrop-blur-[1px]"
             onClick={() => setMobileDrawerOpen(false)}
           />
-          <div className="relative z-10 flex w-[272px] max-w-[85vw] flex-col shadow-2xl">
+          <div className="relative z-10 flex h-full w-[272px] max-w-[85vw] flex-col shadow-2xl">
             <button
               type="button"
               onClick={() => setMobileDrawerOpen(false)}
