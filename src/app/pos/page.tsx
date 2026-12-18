@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowLeft, ScanBarcode, Store } from "lucide-react";
+import { ArrowLeft, ScanBarcode } from "lucide-react";
+import { BrandLogo } from "@/components/ui/brand-logo";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -9,12 +10,10 @@ export default function PosTerminalStubPage() {
     <div className="min-h-screen flex flex-col bg-background">
       <header className="flex h-16 items-center justify-between border-b border-border bg-surface px-5">
         <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent text-white">
-            <Store className="h-4 w-4" />
-          </div>
+          <BrandLogo size="sm" />
           <div>
             <p className="font-display text-lg font-semibold leading-none">
-              Anjalee POS
+              Anjalee&apos;s Closet POS
             </p>
             <p className="text-[11px] text-foreground-muted mt-0.5">
               Counter #01 · Distraction-Free Billing Shell

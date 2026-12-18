@@ -27,7 +27,7 @@ import { cn } from "@/lib/utils";
 const ROUTE_TITLES: Record<string, { title: string; subtitle: string }> = {
   "/": {
     title: "Store Overview",
-    subtitle: "Design System, App Shell & Storefront Status",
+    subtitle: "Live KPIs, Catalog Table & Size × Color Matrix",
   },
   "/inventory": {
     title: "Garment Inventory",
@@ -35,7 +35,11 @@ const ROUTE_TITLES: Record<string, { title: string; subtitle: string }> = {
   },
   "/orders": {
     title: "Orders & Exchanges",
-    subtitle: "Invoices, returns & instant size swaps",
+    subtitle: "COD dispatch orders, invoices & status tracking",
+  },
+  "/orders/new": {
+    title: "Add New Order",
+    subtitle: "Create a COD delivery order with customer & dispatch details",
   },
   "/customers": {
     title: "Customers",

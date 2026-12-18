@@ -1,18 +1,11 @@
-import { ModulePlaceholder } from "@/components/layout/module-placeholder";
+import type { Metadata } from "next";
+import { OrdersDashboard } from "@/components/orders/orders-dashboard";
+
+export const metadata: Metadata = {
+  title: "Orders & COD Dispatch",
+  description: "Manage Cash on Delivery orders, phone numbers, districts, and dispatch statuses.",
+};
 
 export default function OrdersPage() {
-  return (
-    <ModulePlaceholder
-      title="Orders, Returns & Size Exchanges"
-      phase="Scheduled for Phase 5"
-      description="Invoice history and apparel-specific return/size-exchange workflows will live here."
-      highlights={[
-        "Search invoices by bill ID, phone, or cashier",
-        "One-step Size Swap (e.g. M → L) with stock sync",
-        "Store credit voucher & partial refund support",
-        "Reprint thermal or A4 receipt",
-      ]}
-    />
-  );
+  return <OrdersDashboard />;
 }
-
