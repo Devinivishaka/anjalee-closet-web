@@ -58,12 +58,12 @@ function SidebarContent({
           onClick={onNavigate}
           className="flex items-center gap-3 min-w-0 group"
         >
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-accent text-white shadow-xs transition-transform group-hover:scale-[1.03]">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sidebar-accent text-white shadow-xs transition-transform group-hover:scale-[1.03]">
             <Store className="h-4 w-4" />
           </div>
           {!collapsed && (
             <div className="min-w-0">
-              <p className="font-display text-xl font-semibold tracking-tight text-white leading-none truncate">
+              <p className="font-display text-xl font-semibold tracking-tight text-sidebar-fg leading-none truncate">
                 Anjalee
               </p>
               <p className="text-[10px] uppercase tracking-[0.2em] text-sidebar-muted mt-1 truncate">
@@ -112,18 +112,18 @@ function SidebarContent({
                         ? "h-10 w-10 mx-auto justify-center"
                         : "gap-3 px-3 py-2.5",
                       isActive
-                        ? "bg-sidebar-active text-white shadow-[inset_0_0_0_1px_rgba(255,255,255,0.06)]"
+                        ? "bg-sidebar-active text-sidebar-fg font-semibold shadow-[inset_0_0_0_1px_rgba(124,58,237,0.16)]"
                         : "text-sidebar-muted hover:bg-sidebar-hover hover:text-sidebar-fg"
                     )}
                   >
                     {isActive && !collapsed && (
-                      <span className="absolute left-0 top-2 bottom-2 w-1 rounded-r-full bg-accent" />
+                      <span className="absolute left-0 top-2 bottom-2 w-1 rounded-r-full bg-sidebar-accent" />
                     )}
                     <Icon
                       className={cn(
                         "h-[18px] w-[18px] shrink-0 transition-colors",
                         isActive
-                          ? "text-accent"
+                          ? "text-sidebar-accent"
                           : "text-sidebar-muted group-hover:text-sidebar-fg"
                       )}
                     />
@@ -135,8 +135,8 @@ function SidebarContent({
                             className={cn(
                               "rounded-md px-1.5 py-0.5 text-[10px] font-mono font-medium",
                               item.href === "/inventory"
-                                ? "bg-amber-500/15 text-amber-300"
-                                : "bg-sidebar-hover text-sidebar-muted border border-sidebar-border"
+                                ? "bg-low-stock-bg text-low-stock-fg border border-low-stock-border"
+                                : "bg-white/70 text-sidebar-muted border border-sidebar-border"
                             )}
                           >
                             {item.badge}
@@ -157,18 +157,18 @@ function SidebarContent({
         {collapsed ? (
           <div
             title={user?.branch ?? "Colombo Flagship"}
-            className="mx-auto flex h-9 w-9 items-center justify-center rounded-xl bg-sidebar-hover"
+            className="mx-auto flex h-9 w-9 items-center justify-center rounded-xl bg-white/75 border border-sidebar-border"
           >
-            <span className="h-2 w-2 rounded-full bg-emerald-400" />
+            <span className="h-2 w-2 rounded-full bg-in-stock-fg" />
           </div>
         ) : (
-          <div className="rounded-xl bg-sidebar-hover/80 border border-sidebar-border px-3 py-2.5">
+          <div className="rounded-xl bg-white/75 border border-sidebar-border px-3 py-2.5">
             <div className="flex items-center justify-between">
-              <span className="text-[11px] font-medium text-white truncate">
+              <span className="text-[11px] font-semibold text-sidebar-fg truncate">
                 {user?.branch ?? "Colombo Flagship"}
               </span>
-              <span className="inline-flex items-center gap-1 text-[10px] text-emerald-400">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              <span className="inline-flex items-center gap-1 text-[10px] font-medium text-in-stock-fg">
+                <span className="h-1.5 w-1.5 rounded-full bg-in-stock-fg" />
                 Live
               </span>
             </div>
@@ -229,7 +229,7 @@ export function Sidebar() {
               type="button"
               onClick={() => setMobileDrawerOpen(false)}
               aria-label="Close navigation menu"
-              className="absolute right-3 top-4 z-20 flex h-8 w-8 items-center justify-center rounded-lg text-sidebar-muted hover:bg-sidebar-hover hover:text-white cursor-pointer"
+              className="absolute right-3 top-4 z-20 flex h-8 w-8 items-center justify-center rounded-lg text-sidebar-muted hover:bg-sidebar-hover hover:text-sidebar-fg cursor-pointer"
             >
               <X className="h-4 w-4" />
             </button>

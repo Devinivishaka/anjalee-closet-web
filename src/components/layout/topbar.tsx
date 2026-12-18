@@ -27,7 +27,7 @@ import { cn } from "@/lib/utils";
 const ROUTE_TITLES: Record<string, { title: string; subtitle: string }> = {
   "/": {
     title: "Store Overview",
-    subtitle: "Design System, App Shell & Storefront Status",
+    subtitle: "Live KPIs, Catalog Table & Size × Color Matrix",
   },
   "/inventory": {
     title: "Garment Inventory",

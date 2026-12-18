@@ -37,13 +37,14 @@
   --status-out-stock-fg: #be123c;
   --status-out-stock-border: #fecdd3;
 
-  /* Sidebar */
-  --sidebar-bg: #171412;
-  --sidebar-fg: #e7e2da;
-  --sidebar-muted: #9a9187;
-  --sidebar-hover: #26211e;
-  --sidebar-active: #2e2723;
-  --sidebar-border: #2a2420;
+  /* Sidebar (Soft Light Purple / Lavender) */
+  --sidebar-bg: #f3effb;
+  --sidebar-fg: #2b1e44;
+  --sidebar-muted: #6e5c8e;
+  --sidebar-hover: #e9e0f8;
+  --sidebar-active: #dfd2f5;
+  --sidebar-border: #e1d6f2;
+  --sidebar-accent: #7c3aed;
 }
 
 @theme inline {
@@ -81,6 +82,7 @@
   --color-sidebar-hover: var(--sidebar-hover);
   --color-sidebar-active: var(--sidebar-active);
   --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent: var(--sidebar-accent);
 
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-playfair), Georgia, serif;
