@@ -4,6 +4,7 @@ export type NavIconName =
   | "LayoutDashboard"
   | "ScanBarcode"
   | "Shirt"
+  | "PackagePlus"
   | "ReceiptText"
   | "Users"
   | "Truck"
@@ -63,6 +64,13 @@ export const NAV_GROUPS: NavGroup[] = [
   {
     title: "Sales & CRM",
     items: [
+      {
+        label: "Add Order",
+        href: "/orders/new",
+        icon: "PackagePlus",
+        badge: "COD",
+        roles: ["admin", "cashier"],
+      },
       {
         label: "Orders & Exchanges",
         href: "/orders",
@@ -218,6 +226,14 @@ export const QUICK_SEARCH_ITEMS: QuickSearchItem[] = [
     subtitle: "Browse Size × Color matrix, SKUs & low-stock items",
     meta: "Inventory",
     href: "/inventory",
+  },
+  {
+    id: "QS-9",
+    category: "Navigation",
+    title: "Add New COD Order",
+    subtitle: "Enter order #, customer, address, phones, district, near city & COD price",
+    meta: "COD",
+    href: "/orders/new",
   },
 ];
 

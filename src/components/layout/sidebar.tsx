@@ -8,6 +8,7 @@ import {
   ChevronLeft,
   ChevronRight,
   LayoutDashboard,
+  PackagePlus,
   ReceiptText,
   ScanBarcode,
   Settings,
@@ -26,6 +27,7 @@ const ICON_MAP: Record<NavIconName, React.ElementType> = {
   LayoutDashboard,
   ScanBarcode,
   Shirt,
+  PackagePlus,
   ReceiptText,
   Users,
   Truck,
@@ -43,6 +45,11 @@ function SidebarContent({
   const pathname = usePathname();
   const user = useAuthStore((state) => state.user);
   const role = user?.role ?? "admin";
+
+  const allHrefs = React.useMemo(
+    () => NAV_GROUPS.flatMap((group) => group.items.map((item) => item.href)),
+    []
+  );
 
   return (
     <div className="flex h-full flex-col bg-sidebar text-sidebar-fg select-none">
@@ -94,11 +101,18 @@ function SidebarContent({
 
               {visibleItems.map((item) => {
                 const Icon = ICON_MAP[item.icon];
+                const hasMoreSpecificMatch = allHrefs.some(
+                  (href) =>
+                    href !== item.href &&
+                    href.startsWith(`${item.href}/`) &&
+                    (pathname === href || pathname.startsWith(`${href}/`))
+                );
                 const isActive =
                   item.href === "/"
                     ? pathname === "/"
-                    : pathname === item.href ||
-                      pathname.startsWith(`${item.href}/`);
+                    : !hasMoreSpecificMatch &&
+                      (pathname === item.href ||
+                        pathname.startsWith(`${item.href}/`));
 
                 return (
                   <Link
