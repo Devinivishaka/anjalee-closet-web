@@ -10,10 +10,10 @@ import {
   Mail,
   ShieldCheck,
   Sparkles,
-  Store,
   UserCheck,
   Package,
 } from "lucide-react";
+import { BrandLogo } from "@/components/ui/brand-logo";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
@@ -96,15 +96,13 @@ export default function LoginPage() {
         {/* Brand Header */}
         <div className="relative z-10 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-purple-600 text-white shadow-sm">
-              <Store className="h-5 w-5" />
-            </div>
+            <BrandLogo size="lg" />
             <div>
               <p className="font-display text-2xl font-semibold tracking-tight text-white leading-none">
-                Anjalee
+                Anjalee&apos;s Closet
               </p>
-              <p className="text-xs tracking-[0.2em] uppercase text-purple-300/80 mt-1">
-                Cloth Shop OS
+              <p className="text-xs tracking-[0.16em] uppercase text-purple-300/80 mt-1">
+                Keen on Teens Fashion
               </p>
             </div>
           </div>
@@ -198,15 +196,13 @@ export default function LoginPage() {
         <div className="mx-auto w-full max-w-md space-y-7">
           {/* Mobile Brand Header */}
           <div className="flex items-center gap-3 lg:hidden">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent text-white">
-              <Store className="h-5 w-5" />
-            </div>
+            <BrandLogo size="md" />
             <div>
               <p className="font-display text-xl font-semibold leading-none">
-                Anjalee
+                Anjalee&apos;s Closet
               </p>
-              <p className="text-[11px] uppercase tracking-[0.18em] text-foreground-muted mt-0.5">
-                Cloth Shop OS
+              <p className="text-[11px] uppercase tracking-[0.14em] text-foreground-muted mt-0.5">
+                Keen on Teens Fashion
               </p>
             </div>
           </div>

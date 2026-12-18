@@ -13,11 +13,11 @@ import {
   ScanBarcode,
   Settings,
   Shirt,
-  Store,
   Truck,
   Users,
   X,
 } from "lucide-react";
+import { BrandLogo } from "@/components/ui/brand-logo";
 import { NAV_GROUPS, type NavIconName } from "@/lib/navigation";
 import { useAuthStore } from "@/store/use-auth-store";
 import { useUIStore } from "@/store/use-ui-store";
@@ -65,16 +65,17 @@ function SidebarContent({
           onClick={onNavigate}
           className="flex items-center gap-3 min-w-0 group"
         >
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sidebar-accent text-white shadow-xs transition-transform group-hover:scale-[1.03]">
-            <Store className="h-4 w-4" />
-          </div>
+          <BrandLogo
+            size="md"
+            className="transition-transform group-hover:scale-[1.03]"
+          />
           {!collapsed && (
             <div className="min-w-0">
-              <p className="font-display text-xl font-semibold tracking-tight text-sidebar-fg leading-none truncate">
-                Anjalee
+              <p className="font-display text-lg font-semibold tracking-tight text-sidebar-fg leading-none truncate">
+                Anjalee&apos;s Closet
               </p>
-              <p className="text-[10px] uppercase tracking-[0.2em] text-sidebar-muted mt-1 truncate">
-                Cloth Shop OS
+              <p className="text-[10px] uppercase tracking-[0.14em] text-sidebar-muted mt-1 truncate">
+                Keen on Teens Fashion
               </p>
             </div>
           )}

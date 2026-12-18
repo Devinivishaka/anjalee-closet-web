@@ -26,11 +26,15 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Anjalee — Cloth Shop Management System",
-    template: "%s | Anjalee",
+    default: "Anjalee's Closet — Cloth Shop Management System",
+    template: "%s | Anjalee's Closet",
   },
   description:
     "Modern apparel retail & boutique POS, size/color variant inventory, and customer management system.",
+  icons: {
+    icon: "/logo.jpg",
+    apple: "/logo.jpg",
+  },
 };
 
 export default function RootLayout({
