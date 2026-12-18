@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  /* Core Surfaces */
-  --background: #faf8f5;
+  /* Core Surfaces (Soft Pink) */
+  --background: #fce7f3;
   --surface: #ffffff;
-  --surface-muted: #f3efe9;
+  --surface-muted: #f9d5e8;
   --surface-elevated: #ffffff;
 
   /* Ink & Typography */
@@ -13,8 +13,8 @@
   --foreground-subtle: #968e85;
 
   /* Borders */
-  --border: #e7e2da;
-  --border-strong: #d5cdc1;
+  --border: #f3c4dc;
+  --border-strong: #e8a8c9;
 
   /* Brand & Fashion Accents */
   --primary: #1c1917;
@@ -113,10 +113,10 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #d5cdc1;
+  background: #e8a8c9;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #b9afa1;
+  background: #d98ab3;
 }
